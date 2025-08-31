@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "سماعات لاسلكية برو",
+    "price": 249.0,
+    "currency": "SAR",
+    "category": "إلكترونيات",
+    "image": "assets/img/product_1.svg",
+    "description": "سماعات لاسلكية برو بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 2,
+    "name": "ساعة لياقة ذكية",
+    "price": 329.0,
+    "currency": "SAR",
+    "category": "إلكترونيات",
+    "image": "assets/img/product_2.svg",
+    "description": "ساعة لياقة ذكية بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 3,
+    "name": "حقيبة ظهر عملية",
+    "price": 119.0,
+    "currency": "SAR",
+    "category": "إكسسوارات",
+    "image": "assets/img/product_3.svg",
+    "description": "حقيبة ظهر عملية بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 4,
+    "name": "زجاجة ماء حرارية",
+    "price": 59.0,
+    "currency": "SAR",
+    "category": "منزل",
+    "image": "assets/img/product_4.svg",
+    "description": "زجاجة ماء حرارية بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 5,
+    "name": "لوحة مفاتيح ميكانيكية",
+    "price": 289.0,
+    "currency": "SAR",
+    "category": "كمبيوتر",
+    "image": "assets/img/product_5.svg",
+    "description": "لوحة مفاتيح ميكانيكية بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 6,
+    "name": "ماوس ألعاب",
+    "price": 149.0,
+    "currency": "SAR",
+    "category": "كمبيوتر",
+    "image": "assets/img/product_6.svg",
+    "description": "ماوس ألعاب بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 7,
+    "name": "دفتر مُخطط أسبوعي",
+    "price": 39.0,
+    "currency": "SAR",
+    "category": "قرطاسية",
+    "image": "assets/img/product_7.svg",
+    "description": "دفتر مُخطط أسبوعي بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  },
+  {
+    "id": 8,
+    "name": "كوب قهوة عازل",
+    "price": 45.0,
+    "currency": "SAR",
+    "category": "منزل",
+    "image": "assets/img/product_8.svg",
+    "description": "كوب قهوة عازل بجودة عالية وضمان 12 شهر. توصيل سريع داخل المملكة."
+  }
+]
